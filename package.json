@@ -1,0 +1,27 @@
+{
+  "name": "soft1711",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/LooMuun/Soft1711#readme",
+  "bugs": {
+    "url": "https://github.com/LooMuun/Soft1711/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LooMuun/Soft1711.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
